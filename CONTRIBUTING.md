@@ -31,7 +31,8 @@ the markdown around it, and compare it with the same output on the base branch.
 
 Check the run itself:
 
-- Every job of the workflow run succeeded.
+- Every job of the workflow run that was expected to run succeeded. Jobs may be skipped only where the selected
+  inputs explain it, such as requirements generation when `generate-requirements` is `false`.
 - No notebook has an `error` output or a traceback, and no code cell that should produce output is empty.
 - Execution counts run in order from top to bottom, and each output matches the code above it. A chart that lacks the
   traces its code draws, or progress output with the wrong number of lines, is left over from an earlier run.
@@ -101,9 +102,10 @@ re-run.
 
 ### Merging `main` into a branch with re-run notebooks
 
-Almost every line of a re-run notebook differs from `main`, so a merge conflicts in every notebook. Resolving those
-conflicts by keeping the branch's copy silently reverts every source change that was merged to `main` in the meantime.
-Git also does not carry changes into a notebook that the branch renamed.
+Most lines of a re-run notebook differ from `main`, so a merge can conflict in many notebooks. Resolving those
+conflicts by keeping the branch's copy silently discards the source changes that were merged to `main` in the
+meantime. Large output changes can also stop Git from recognizing a renamed notebook, and then changes from `main`
+do not reach it.
 
 - Merge `main` first and re-run the recipes last.
 - After the merge, compare the cell sources of each notebook, ignoring outputs, with `main`. The only differences
