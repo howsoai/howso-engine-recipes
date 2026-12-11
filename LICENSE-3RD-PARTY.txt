@@ -1,10 +1,10 @@
 Faker
-40.63.0
+40.69.0
 MIT License
 joke2k
 https://github.com/joke2k/faker
 Faker is a Python package that generates fake data for you.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/faker-40.63.0.dist-info/licenses/LICENSE.txt
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/faker-40.69.0.dist-info/licenses/LICENSE.txt
 Copyright (c) 2012 Daniele Faraglia
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -722,12 +722,12 @@ Annotate AST trees with source code positions
 
 
 async-lru
-2.4.0
+2.5.0
 MIT License
 UNKNOWN
 https://github.com/aio-libs/async-lru
 Simple LRU cache for asyncio
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/async_lru-2.4.0.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/async_lru-2.5.0.dist-info/licenses/LICENSE
 The MIT License
 
 Copyright (c) 2018 aio-libs team https://github.com/aio-libs/
@@ -784,12 +784,12 @@ SOFTWARE.
 
 
 babel
-2.18.0
-BSD License
-Armin Ronacher
+2.19.0
+BSD-3-Clause
+Armin Ronacher <armin.ronacher@active-4.com>
 https://babel.pocoo.org/
 Internationalization utilities
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/babel-2.18.0.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/babel-2.19.0.dist-info/licenses/LICENSE
 Copyright (c) 2013-2026 by the Babel Team, see AUTHORS for more information.
 
 Redistribution and use in source and binary forms, with or without
@@ -857,28 +857,6 @@ and other contributors
 Beautiful Soup has an optional dependency on the soupsieve library,
 which is also made available under the MIT license. Copyright (c)
 Isaac Muse
-
-
-bleach
-6.4.0
-Apache Software License
-UNKNOWN
-https://github.com/mozilla/bleach
-An easy safelist-based HTML-sanitizing tool.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/bleach-6.4.0.dist-info/licenses/LICENSE
-Copyright (c) 2014-2017, Mozilla Foundation
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
 
 
 certifi
@@ -1352,12 +1330,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 fonttools
-4.68.0
+4.69.1
 MIT
 Just van Rossum
 http://github.com/fonttools/fonttools
 Tools to manipulate font files
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/fonttools-4.68.0.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/fonttools-4.69.1.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2017 Just van Rossum
@@ -1764,12 +1742,12 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 
 geopandas
-1.2.0
+1.2.1
 BSD-3-Clause
 Kelsey Jordahl <kjordahl@alum.mit.edu>
 https://github.com/geopandas/geopandas
 Geographic pandas extensions
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/geopandas-1.2.0.dist-info/licenses/LICENSE.txt
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/geopandas-1.2.1.dist-info/licenses/LICENSE.txt
 Copyright (c) 2013-2022, GeoPandas developers.
 All rights reserved.
 
@@ -1865,12 +1843,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 httpx
-0.28.1
-BSD License
+0.29.0
+BSD-3-Clause
 Tom Christie <tom@tomchristie.com>
 https://github.com/encode/httpx
 The next generation HTTP client.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/httpx-0.28.1.dist-info/licenses/LICENSE.md
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/httpx-0.29.0.dist-info/licenses/LICENSE.md
 Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).
 All rights reserved.
 
@@ -1915,12 +1893,12 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 idna
-3.20
+3.22
 BSD-3-Clause
 Kim Davies <kim+pypi@gumleaf.org>
 https://github.com/kjd/idna
 Internationalized Domain Names in Applications (IDNA)
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/idna-3.20.dist-info/licenses/LICENSE.md
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/idna-3.22.dist-info/licenses/LICENSE.md
 BSD 3-Clause License
 
 Copyright (c) 2013-2026, Kim Davies and contributors.
@@ -2080,12 +2058,12 @@ to indicate the copyright and license terms:
 
 
 ipython_pygments_lexers
-1.1.1
-BSD License
+1.2.0
+BSD-3-Clause
 The IPython Development Team <ipython-dev@python.org>
 https://github.com/ipython/ipython-pygments-lexers
 Defines a variety of Pygments lexers for highlighting IPython code.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/ipython_pygments_lexers-1.1.1.dist-info/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/ipython_pygments_lexers-1.2.0.dist-info/licenses/LICENSE
 BSD 3-Clause License
 
 - Copyright (c) 2012-Present, IPython Development Team
@@ -2177,12 +2155,12 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
 jedi
-0.20.1
+0.20.2
 MIT License
 David Halter
 https://github.com/davidhalter/jedi
 An autocompletion tool for Python that can be used for text editors.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jedi-0.20.1.dist-info/LICENSE.txt
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jedi-0.20.2.dist-info/licenses/LICENSE.txt
 All contributions towards Jedi are MIT licensed.
 
 -------------------------------------------------------------------------------
@@ -2706,12 +2684,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 jupyter_builder
-1.3.0
+1.3.1
 Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT
 Jupyter Development Team <jupyter@googlegroups.com>
 https://jupyter.org
 JupyterLab build tools
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyter_builder-1.3.0.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyter_builder-1.3.1.dist-info/licenses/LICENSE
 BSD 3-Clause License
 
 Copyright (c) 2024, Jupyter Development Team
@@ -2823,12 +2801,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 jupyter_server
-2.21.1
+2.21.2
 BSD License
 Jupyter Development Team <jupyter@googlegroups.com>
 https://jupyter-server.readthedocs.io
 The backend—i.e. core services, APIs, and REST endpoints—to Jupyter web applications.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyter_server-2.21.1.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyter_server-2.21.2.dist-info/licenses/LICENSE
 BSD 3-Clause License
 
 - Copyright (c) 2001-2015, IPython Development Team
@@ -2902,12 +2880,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 jupyterlab
-4.6.6
+4.6.7
 BSD License
 Jupyter Development Team <jupyter@googlegroups.com>
 https://jupyter.org
 JupyterLab computational environment
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyterlab-4.6.6.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyterlab-4.6.7.dist-info/licenses/LICENSE
 Copyright (c) 2015-2026 Project Jupyter Contributors
 All rights reserved.
 
@@ -2974,12 +2952,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 jupyterlab_server
-2.28.1
+2.29.0
 BSD License
 Jupyter Development Team <jupyter@googlegroups.com>
 https://jupyterlab-server.readthedocs.io
 A set of server components for JupyterLab and JupyterLab like applications.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyterlab_server-2.28.1.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/jupyterlab_server-2.29.0.dist-info/licenses/LICENSE
 Copyright (c) 2015-2017, Project Jupyter Contributors
 All rights reserved.
 
@@ -4961,12 +4939,12 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 
 mmh3
-5.3.1
+5.3.2
 MIT License
 Hajime Senuma <hajime.senuma@gmail.com>
 https://pypi.org/project/mmh3/
 Python extension for MurmurHash (MurmurHash3), a set of fast and robust hash functions.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/mmh3-5.3.1.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/mmh3-5.3.2.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2011-2026 Hajime Senuma
@@ -4990,12 +4968,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 narwhals
-2.29.0
+2.31.0
 MIT
 Marco Gorelli
 https://github.com/narwhals-dev/narwhals
 Extremely lightweight compatibility layer between dataframe libraries
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/narwhals-2.29.0.dist-info/licenses/LICENSE.md
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/narwhals-2.31.0.dist-info/licenses/LICENSE.md
 MIT License
 
 Copyright (c) 2024 to present, Marco Gorelli
@@ -5059,12 +5037,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 nbconvert
-7.17.2
+7.18.0
 BSD License
 Jupyter Development Team <jupyter@googlegroups.com>
 https://jupyter.org
 Convert Jupyter Notebooks (.ipynb files) to other formats.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/nbconvert-7.17.2.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/nbconvert-7.18.0.dist-info/licenses/LICENSE
 BSD 3-Clause License
 
 - Copyright (c) 2001-2015, IPython Development Team
@@ -5219,12 +5197,12 @@ NetworkX is distributed with the 3-clause BSD license.
 
 
 notebook
-7.6.5
+7.6.6
 BSD License
 Jupyter Development Team <jupyter@googlegroups.com>
 https://github.com/jupyter/notebook
 Jupyter Notebook - A web-based notebook environment for interactive computing
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/notebook-7.6.5.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/notebook-7.6.6.dist-info/licenses/LICENSE
 BSD 3-Clause License
 
 - Copyright (c) 2001-2015, IPython Development Team
@@ -7558,12 +7536,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 parso
-0.8.7
+0.8.8
 MIT License
 David Halter
 https://github.com/davidhalter/parso
 A Python Parser
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/parso-0.8.7.dist-info/LICENSE.txt
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/parso-0.8.8.dist-info/LICENSE.txt
 All contributions towards parso are MIT licensed.
 
 Some Python files have been taken from the standard library and are therefore
@@ -9265,12 +9243,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 platformdirs
-4.14.8
+4.14.10
 MIT
 UNKNOWN
 https://github.com/tox-dev/platformdirs
 A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/platformdirs-4.14.8.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/platformdirs-4.14.10.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2010-202x The platformdirs developers
@@ -12039,12 +12017,12 @@ OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 pynndescent
-0.7.0
+0.8.0
 BSD-2-Clause
 Leland McInnes <leland.mcinnes@gmail.com>
 http://github.com/lmcinnes/pynndescent
 Nearest Neighbor Descent
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/pynndescent-0.7.0.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/pynndescent-0.8.0.dist-info/licenses/LICENSE
 BSD 2-Clause License
 
 Copyright (c) 2018, Leland McInnes
@@ -12335,12 +12313,12 @@ THE SOFTWARE.
 
 
 regex
-2026.11.23
+2026.12.10
 Apache-2.0 AND CNRI-Python
 Matthew Barnett <regex@mrabarnett.plus.com>
 https://github.com/mrabarnett/mrab-regex
 Alternative regular expression module, to replace re.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/regex-2026.11.23.dist-info/licenses/LICENSE.txt
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/regex-2026.12.10.dist-info/licenses/LICENSE.txt
 This work was derived from the 're' module of CPython 2.6 and CPython 3.1,
 copyright (c) 1998-2001 by Secret Labs AB and licensed under CNRI's Python 1.6
 license.
@@ -12914,12 +12892,12 @@ SOFTWARE.
 
 
 scikit-learn
-1.9.1
+1.10.0
 BSD-3-Clause
 UNKNOWN
 https://scikit-learn.org
 A set of python modules for machine learning and data mining
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/scikit_learn-1.9.1.dist-info/licenses/COPYING
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/scikit_learn-1.10.0.dist-info/licenses/COPYING
 BSD 3-Clause License
 
 Copyright (c) 2007-2026 The scikit-learn developers.
@@ -14201,12 +14179,12 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 soupsieve
-4.1.3
+4.1.4
 MIT
 Isaac Muse <Isaac.Muse@gmail.com>
 https://github.com/facelessuser/soupsieve
 A modern CSS selector implementation for Beautiful Soup.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/soupsieve-4.1.3.dist-info/licenses/LICENSE.md
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/soupsieve-4.1.4.dist-info/licenses/LICENSE.md
 MIT License
 
 Copyright (c) 2018 - 2026 Isaac Muse <isaacmuse@gmail.com>
@@ -14261,12 +14239,12 @@ SOFTWARE.
 
 
 terminado
-0.18.1
+0.19.0
 BSD License
 Jupyter Development Team <jupyter@googlegroups.com>
 https://github.com/jupyter/terminado
 Tornado websocket backend for the Xterm.js Javascript terminal emulator library.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/terminado-0.18.1.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/terminado-0.19.0.dist-info/licenses/LICENSE
 BSD 2-Clause License
 
 - Copyright (c) 2014-, Jupyter development team
@@ -14329,51 +14307,13 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-tinycss2
-1.5.1
-BSD License
-Simon Sapin <simon.sapin@exyr.org>
-https://www.courtbouillon.org/tinycss2
-A tiny CSS parser
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/tinycss2-1.5.1.dist-info/licenses/LICENSE
-BSD 3-Clause License
-
-Copyright (c) 2013-2020, Simon Sapin and contributors.
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-* Redistributions of source code must retain the above copyright notice, this
-  list of conditions and the following disclaimer.
-
-* Redistributions in binary form must reproduce the above copyright notice,
-  this list of conditions and the following disclaimer in the documentation
-  and/or other materials provided with the distribution.
-
-* Neither the name of the copyright holder nor the names of its
-  contributors may be used to endorse or promote products derived from
-  this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
 tornado
-6.6.1
+6.6.2
 Apache Software License
 Facebook
 http://www.tornadoweb.org/
 Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/tornado-6.6.1.dist-info/licenses/LICENSE
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/tornado-6.6.2.dist-info/licenses/LICENSE
 
                                  Apache License
                            Version 2.0, January 2004
@@ -14673,6 +14613,36 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+turbohtml
+1.16.5
+MIT
+UNKNOWN
+https://github.com/tox-dev/turbohtml
+A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core.
+/home/runner/work/_temp/licenses/lib/python3.12/site-packages/turbohtml-1.16.5.dist-info/licenses/LICENSE
+MIT License
+
+Copyright (c) 2026 Bernát Gábor and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 
 typing_extensions
@@ -15120,44 +15090,6 @@ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
 DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-
-webencodings
-0.6.1
-BSD License
-Simon Sapin <simon.sapin@exyr.org>
-https://github.com/CourtBouillon/webencodings
-Character encoding aliases for legacy web content
-/home/runner/work/_temp/licenses/lib/python3.12/site-packages/webencodings-0.6.1.dist-info/licenses/LICENSE
-BSD 3-Clause License
-
-Copyright (c) 2012, Simon Sapin
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are met:
-
-1. Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
-
-2. Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
-
-3. Neither the name of the copyright holder nor the names of its
-   contributors may be used to endorse or promote products derived from
-   this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
-AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
-IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
-DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
-SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
-CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
-OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
