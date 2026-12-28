@@ -1,5 +1,5 @@
 {
-    "image": "ghcr.io/howsoai/howso:71.0.0-python3.14",
+    "image": "ghcr.io/howsoai/howso:72.0.0-python3.14",
     "customizations": {
         "vscode": {
           "extensions": ["ms-toolsai.jupyter"]
